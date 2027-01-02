@@ -115,4 +115,4 @@ All weights are configured in one place (`src/lib/recommendation/scoring.ts` -> 
 2. Import the project into [Vercel](https://vercel.com/).
 3. In **Vercel Project Settings → General → Node.js Version**, ensure **20.x** is selected (Vercel also reads `"engines": { "node": "20.x" }` in `package.json` and `.nvmrc` automatically).
 4. In **Vercel Project Settings → Environment Variables**, set `API_MODE=MOCK` (or `API_MODE=LIVE` with `FOODOSCOPE_API_KEY` when connecting to live Foodoscope endpoints).
-5. Click **Deploy**. Zero native `node-gyp` modules are used, so `npm install` and `npm run build` succeed cleanly on Vercel Serverless
+5. Click **Deploy**. Zero native `node-gyp` modules are used, so `npm install` and `npm run build` succeed cleanly on Vercel Serverless.
